@@ -10,7 +10,7 @@ Bài viết này đi theo đúng thứ tự đó. Chương 1 giúp bạn làm qu
 
 ## Giới thiệu tác giả
 
-\[Điền tên, công việc hiện tại và lý do bạn viết về Claude, khoảng 3–4 câu.\]
+Tôi là Vũ Văn Sơn, làm việc trong lĩnh vực đầu tư, tư vấn tài chính và thương mại xuất nhập khẩu. Tôi đang học AI để tự động hóa công việc của mình.
 
 ## Chương 1. Bắt đầu với Claude AI: “Người đồng hành” mới
 
@@ -177,7 +177,6 @@ Nếu thiếu thông tin, hãy hỏi tôi trước.
 
 Đọc thêm:
 
-- [Chương 2 bản đầy đủ](https://claude.ai/artifact/BV91G3DDb44z9in1Ee9i6v), có thêm ví dụ, bảng lỗi thường gặp và đề bài mẫu.
 - [Hướng dẫn viết prompt của Anthropic](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices) (tiếng Anh).
 
 ## Lời kết
